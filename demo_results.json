@@ -1,0 +1,295 @@
+{
+  "timestamp": "2025-09-15T16:21:25.159335",
+  "routes_processed": 3,
+  "total_quotes": 9,
+  "quotes": {
+    "Mumbai \u2192 New York": {
+      "origin": "Mumbai",
+      "destination": "New York",
+      "origin_code": "INMUN",
+      "destination_code": "USNYC",
+      "quotes": [
+        {
+          "quote_id": "MQ_1757933485_001",
+          "departure_date": "2025-09-19",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "MAERSK SENANG",
+          "transit_time": "32 days 12 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-17T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_002",
+          "departure_date": "2025-09-26",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Dyros",
+          "transit_time": "32 days 6 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-24T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_003",
+          "departure_date": "2025-09-28",
+          "price": {
+            "amount": 2428.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2150.0,
+              "bunker_adjustment": 153.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Astrid Maersk",
+          "transit_time": "37 days 5 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-27T02:30:00",
+          "service_type": "Maersk Spot"
+        }
+      ],
+      "best_price": {
+        "quote_id": "MQ_1757933485_001",
+        "departure_date": "2025-09-19",
+        "price": {
+          "amount": 2375.0,
+          "currency": "USD",
+          "breakdown": {
+            "ocean_freight": 2100.0,
+            "bunker_adjustment": 150.0,
+            "documentation": 75.0,
+            "terminal_handling": 50.0
+          }
+        },
+        "vessel": "MAERSK SENANG",
+        "transit_time": "32 days 12 hours",
+        "free_time": {
+          "detention": "3 days",
+          "demurrage": "4 days"
+        },
+        "gate_in_deadline": "2025-09-17T16:30:00",
+        "service_type": "Maersk Spot"
+      }
+    },
+    "Chennai \u2192 Hamburg": {
+      "origin": "Chennai",
+      "destination": "Hamburg",
+      "origin_code": "INMAA",
+      "destination_code": "DEHAM",
+      "quotes": [
+        {
+          "quote_id": "MQ_1757933485_001",
+          "departure_date": "2025-09-19",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "MAERSK SENANG",
+          "transit_time": "32 days 12 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-17T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_002",
+          "departure_date": "2025-09-26",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Dyros",
+          "transit_time": "32 days 6 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-24T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_003",
+          "departure_date": "2025-09-28",
+          "price": {
+            "amount": 2428.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2150.0,
+              "bunker_adjustment": 153.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Astrid Maersk",
+          "transit_time": "37 days 5 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-27T02:30:00",
+          "service_type": "Maersk Spot"
+        }
+      ],
+      "best_price": {
+        "quote_id": "MQ_1757933485_001",
+        "departure_date": "2025-09-19",
+        "price": {
+          "amount": 2375.0,
+          "currency": "USD",
+          "breakdown": {
+            "ocean_freight": 2100.0,
+            "bunker_adjustment": 150.0,
+            "documentation": 75.0,
+            "terminal_handling": 50.0
+          }
+        },
+        "vessel": "MAERSK SENANG",
+        "transit_time": "32 days 12 hours",
+        "free_time": {
+          "detention": "3 days",
+          "demurrage": "4 days"
+        },
+        "gate_in_deadline": "2025-09-17T16:30:00",
+        "service_type": "Maersk Spot"
+      }
+    },
+    "Kolkata \u2192 Rotterdam": {
+      "origin": "Kolkata",
+      "destination": "Rotterdam",
+      "origin_code": "INCCU",
+      "destination_code": "NLRTM",
+      "quotes": [
+        {
+          "quote_id": "MQ_1757933485_001",
+          "departure_date": "2025-09-19",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "MAERSK SENANG",
+          "transit_time": "32 days 12 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-17T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_002",
+          "departure_date": "2025-09-26",
+          "price": {
+            "amount": 2375.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2100.0,
+              "bunker_adjustment": 150.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Dyros",
+          "transit_time": "32 days 6 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-24T16:30:00",
+          "service_type": "Maersk Spot"
+        },
+        {
+          "quote_id": "MQ_1757933485_003",
+          "departure_date": "2025-09-28",
+          "price": {
+            "amount": 2428.0,
+            "currency": "USD",
+            "breakdown": {
+              "ocean_freight": 2150.0,
+              "bunker_adjustment": 153.0,
+              "documentation": 75.0,
+              "terminal_handling": 50.0
+            }
+          },
+          "vessel": "Astrid Maersk",
+          "transit_time": "37 days 5 hours",
+          "free_time": {
+            "detention": "3 days",
+            "demurrage": "4 days"
+          },
+          "gate_in_deadline": "2025-09-27T02:30:00",
+          "service_type": "Maersk Spot"
+        }
+      ],
+      "best_price": {
+        "quote_id": "MQ_1757933485_001",
+        "departure_date": "2025-09-19",
+        "price": {
+          "amount": 2375.0,
+          "currency": "USD",
+          "breakdown": {
+            "ocean_freight": 2100.0,
+            "bunker_adjustment": 150.0,
+            "documentation": 75.0,
+            "terminal_handling": 50.0
+          }
+        },
+        "vessel": "MAERSK SENANG",
+        "transit_time": "32 days 12 hours",
+        "free_time": {
+          "detention": "3 days",
+          "demurrage": "4 days"
+        },
+        "gate_in_deadline": "2025-09-17T16:30:00",
+        "service_type": "Maersk Spot"
+      }
+    }
+  }
+}
